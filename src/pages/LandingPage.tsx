@@ -19,7 +19,7 @@ export default function LandingPage() {
             <ArrowRight className="ml-2 h-5 w-5" />
           </a>
           <a
-            href="https://github.com" // Replace with your actual GitHub repo link
+            href="https://github.com/vro119/Talentflow/tree/main" // Replace with your actual GitHub repo link
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white border border-gray-300 text-gray-700 hover:bg-gray-50 transition-colors"

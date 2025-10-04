@@ -4,7 +4,7 @@ TALENTFLOW is a local-first, HR-centric hiring platform with a modern dark UI. I
 
 ## Live Demo
 
-Check out the live version here:
+Check out the live version here: https://talentflow-green.vercel.app/
 
 ## Tech Stack
 
